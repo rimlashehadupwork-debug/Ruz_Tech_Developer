@@ -1,0 +1,21 @@
+{
+  "name": "ruztechdeveloper",
+  "private": true,
+  "version": "1.0.0",
+  "description": "RuzTechDeveloper - Premium 3D Storytelling Website",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "start": "turbo start",
+    "lint": "turbo lint",
+    "clean": "turbo clean"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  },
+  "packageManager": "npm@10.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
